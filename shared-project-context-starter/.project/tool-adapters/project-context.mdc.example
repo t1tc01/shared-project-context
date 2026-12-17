@@ -1,0 +1,5 @@
+---
+description: Shared project context bootstrap
+alwaysApply: true
+---
+Read root `AGENTS.md` and `.project/ai-workflow.md`. Use `docs/00-project/project-index.md`. Do not invent facts; report missing or conflicting sources.
